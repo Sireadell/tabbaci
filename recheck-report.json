@@ -1,0 +1,656 @@
+{
+  "checked": "2026-12-18T12:56:01.489Z",
+  "contract": "finalenc2.testnet",
+  "rounds_on_chain": 50,
+  "finished": 49,
+  "match": 0,
+  "open": 49,
+  "mismatch": 0,
+  "headline": "49 of 49 finished rounds: 0 mismatch (0 fully MATCH, 49 with lines this machine could not test)",
+  "results": [
+    {
+      "round": 2,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 3,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 4,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 9,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-4.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 5,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 11,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 7 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY outcome follows from the numbers and judges needs the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-5.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 6,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 11,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 7 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY outcome follows from the numbers and judges needs the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-6.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 7,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 12,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 7 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-7.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 8,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 15,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-8.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 9,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 15,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-9.bundle.json; pass --tx <atte"
+      ]
+    },
+    {
+      "round": 10,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 13,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-10.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 11,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 12,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 4 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-11.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 12,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 12,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 4 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-12.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 13,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 12,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 4 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signature cannot rebuild the question without the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-13.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 14,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 11,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY source 4 bytes match their fingerprint archived bytes missing",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY outcome follows from the numbers and judges needs the archived sources",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-14.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 15,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 4,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 16,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 17,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 18,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 2,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 19,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 20,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 21,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 22,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 23,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 24,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 25,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 26,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 1,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 27,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 28,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 29,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 11,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY judge 0 (deepseek-ai/DeepSeek-V4.1-Flash-1017) signed by the model's attested key valid signature from 0xfe0071895500a9755c18044948ab4f4e1a7f337e;",
+        "CANNOT VERIFY judge 1 (Qwen/Qwen3.8-27B) signed by the model's attested key valid signature from 0x835ab53d20294ef795906dff21ae4c045336aa26; give --signer \"Qwen",
+        "CANNOT VERIFY judge 2 (Qwen/Qwen3.6-35B-A3B-FP8) signed by the model's attested key valid signature from 0xfdbd7952498b333206f360d71d97a1e0961e8ddf; give --sign",
+        "CANNOT VERIFY sealed-box attestation (outlayer-verify) no saved proof at /home/runner/work/tabbaci/tabbaci/proofs/finalenc2/round-29.bundle.json; pass --tx <att"
+      ]
+    },
+    {
+      "round": 30,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 31,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 32,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 1,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 33,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 34,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 35,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 36,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 37,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 38,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 39,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 40,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 41,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 1,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 42,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 43,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 44,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 45,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 46,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 47,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 48,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 49,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 0,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY contract has no upgrade method {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    },
+    {
+      "round": 50,
+      "state": "OPEN",
+      "exit": 2,
+      "matched": 2,
+      "mismatches": [],
+      "open": [
+        "CANNOT VERIFY contract has no keys {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}",
+        "CANNOT VERIFY courtroom program matches its fingerprint {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastn",
+        "CANNOT VERIFY read the round {\"code\":-429,\"message\":\"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}"
+      ]
+    }
+  ]
+}
